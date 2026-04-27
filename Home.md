@@ -9,7 +9,7 @@ Welcome to the **zekbot420** wiki. This is the living documentation for the repo
 
 ## Quick Links (start here)
 
-- **Getting Started / Installation** → `Getting-Started`
+- [**Getting Started / Installation**](https://github.com/himynameisdon/zekbot420/wiki/Getting-Started)
 - **Configuration** → `Configuration`
 - **Deploying Slash Commands** → `Slash-Commands`
 - [**General Commands**]()
