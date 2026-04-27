@@ -33,15 +33,15 @@ If music is already playing, your file is added to the queue.
 ```
 
 ## More commands
-`,wp` / `,whatsplaying` — shows now playing info + metadata
-`,queue` / `,q` — shows current queue
-`,pause` — pause/resume
-`,skip` — skip current track
-`,restart` — restart current track
-`,remove <position>` — remove a queued track
-`,clearqueue` — clear queued tracks
-`,stop` — stop, clear queue and leave VC
-`,leave` — disconnect bot from VC
+* `,wp` / `,whatsplaying` — shows now playing info + metadata
+* `,queue` / `,q` — shows current queue
+* `,pause` — pause/resume
+* `,skip` — skip current track
+* `,restart` — restart current track
+* `,remove <position>` — remove a queued track
+* `,clearqueue` — clear queued tracks
+* `,stop` — stop, clear queue and leave VC
+* `,leave` — disconnect bot from VC
 
 ## Notes
 - You must be in a voice channel to use ,play.
