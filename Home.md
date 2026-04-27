@@ -104,7 +104,7 @@ The wiki will call out required permissions on each command page, plus any recom
 
 If you’re a:
 
-- **Server admin/mod:** start with [Moderation](https://github.com/himynameisdon/zekbot420/wiki/Moderation) + **Configuration**
+- **Server admin/mod:** start with [**Moderation**](https://github.com/himynameisdon/zekbot420/wiki/Moderation) + **Configuration**
 - **Regular user:** start with **General Commands**
 - **Developer:** start with **Getting Started** + **Slash Commands** + **Project Structure**
 
