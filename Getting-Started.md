@@ -17,4 +17,4 @@ Before running the bot, make sure you have:
 5. Run the bot (`node index.js`)
 6. Use `help` (or `/help` if slash commands work) to view commands in Discord
 
-This wiki will document the exact commands for each step on the pages listed above.
+The bot is now ready for use!
