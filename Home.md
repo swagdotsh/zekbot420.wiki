@@ -12,11 +12,10 @@ Welcome to the **zekbot420** wiki. This is the living documentation for the repo
 - **Getting Started / Installation** → `Getting-Started`
 - **Configuration** → `Configuration`
 - **Deploying Slash Commands** → `Slash-Commands`
-- **Commands Index** → `Commands`
-- **Moderation Guide** → `Moderation`
-- **Last.fm Guide** → `lastfm`
+- [**General Commands**]()
+- [**Moderation Guide**](https://github.com/himynameisdon/zekbot420/wiki/Moderation)
+- [Last.fm Guide]()
 - [**Playing Music**](https://github.com/himynameisdon/zekbot420/wiki/Playing-Music)
-- **Troubleshooting** → `Troubleshooting`
 
 ---
 
@@ -105,7 +104,7 @@ The wiki will call out required permissions on each command page, plus any recom
 
 If you’re a:
 
-- **Server admin/mod:** start with **Moderation** + **Configuration**
-- **Regular user:** start with **Commands**
+- **Server admin/mod:** start with [Moderation](https://github.com/himynameisdon/zekbot420/wiki/Moderation) + **Configuration**
+- **Regular user:** start with **General Commands**
 - **Developer:** start with **Getting Started** + **Slash Commands** + **Project Structure**
 
