@@ -15,6 +15,7 @@ Welcome to the **zekbot420** wiki. This is the living documentation for the repo
 - **Commands Index** → `Commands`
 - **Moderation Guide** → `Moderation`
 - **Last.fm Guide** → `lastfm`
+- [**Playing Music**](https://github.com/himynameisdon/zekbot420/wiki/Playing-Music)
 - **Troubleshooting** → `Troubleshooting`
 
 ---
