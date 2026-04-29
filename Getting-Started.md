@@ -10,7 +10,7 @@ Before running the bot, make sure you have:
 - A **Discord bot token** (from the Discord Developer Portal)
 - Any required API keys (if you enable integrations like *last.fm*)
 
-1. Clone the repo
+1. Clone the repo (open your terminal and run `git clone https://github.com/himynameisdon/zekbot420.git`)
 2. Install dependencies (run `rpm install` while inside the repo in your IDE/Terminal)
 3. Configure environment + bot settings
 4. (If applicable) deploy slash commands
