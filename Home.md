@@ -10,8 +10,7 @@ Welcome to the **zekbot420** wiki. This is the living documentation for the repo
 ## Quick Links (start here)
 
 - [**Getting Started / Installation**](https://github.com/himynameisdon/zekbot420/wiki/Getting-Started)
-- **Configuration** → `Configuration`
-- **Deploying Slash Commands** → `Slash-Commands`
+- [**Configuration**](https://github.com/justadonisstar/zekbot420/wiki/Configuration)
 - [**General Commands**]()
 - [**Moderation Guide**](https://github.com/himynameisdon/zekbot420/wiki/Moderation)
 - [Last.fm Guide]()
