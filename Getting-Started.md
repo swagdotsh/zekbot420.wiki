@@ -9,6 +9,7 @@ Before running the bot, make sure you have:
 - **npm** (comes with Node.js anyway)
 - A **Discord bot token** (from the Discord Developer Portal)
 - Any required API keys (if you enable integrations like *last.fm*)
+- A PostgresSQL-supported database (I recommend [Neon](https://neon.com/))
 
 1. Clone the repo (open your terminal and run `git clone https://github.com/himynameisdon/zekbot420.git`)
 2. Install dependencies (run `rpm install` while inside the repo in your IDE/Terminal)
