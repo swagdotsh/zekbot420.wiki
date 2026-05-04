@@ -8,10 +8,11 @@ zekbot420 uses both a `.env` file and a `config.json` to set up the bot and allo
 Add a `.env` file in the project root (or edit the existing one) with placeholders like:
 
 ```
-DISCORD_TOKEN=YOUR_DISCORD_BOT_TOKEN
+TOKEN=YOUR_DISCORD_BOT_TOKEN
 DISCORD_CLIENT_ID="BOTS_CLIENT_ID"
 GUILD_ID="DEVELOPMENT_TESTING_SERVER_ID"
 PREFIX="Use any prefix you like, default is ,"
+NEON_DATABASE_URL="postgresql://[DATABASE URL]"
 
 # Add other optional environment variables your setup requires, for example:
 
