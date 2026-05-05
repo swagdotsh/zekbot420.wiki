@@ -35,7 +35,10 @@ SOUNDCLOUD_CLIENT_ID=YOUR_SOUNDCLOUD_CLIENT_ID
 
 Create a `config.json` in the project root and set the values for your bot/server. Example structure I use for the main zekbot420 instance:
 ```json
-
+{
+  "prefix": ",",
+  "token": "YOUR_BOTS_TOKEN"
+}
 ```
 
 ## Running zekbot420
