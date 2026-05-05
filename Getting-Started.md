@@ -13,7 +13,7 @@ Before running the bot, make sure you have:
 Open your terminal and run:
 
 ```
-git clone https://github.com/himynameisdon/zekbot420.git
+git clone https://github.com/swagdotsh/zekbot420.git
 ```
 Next, navigate to that folder with `cd`:
 ```
